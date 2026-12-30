@@ -1,0 +1,17 @@
+# Local secrets / user config (never commit)
+*.local
+.env
+.env.*
+config.local.js
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Backups & temporary files
+*.zip
+*.log
+node_modules/

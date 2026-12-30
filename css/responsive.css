@@ -1,0 +1,49 @@
+/* StudySync — responsive adjustments for phones and educational tablets */
+@media (min-width: 900px) {
+  .app-header { padding-inline: 24px; }
+  .app-main { padding: 26px 28px 48px; }
+  .bottom-nav { display: none; }
+  .sidebar { transform: translateX(0); box-shadow: none; width: 250px; }
+  .app-shell { display: grid; grid-template-columns: 250px 1fr; grid-template-rows: 62px 1fr; min-height: 100dvh; }
+  .app-header { grid-column: 1 / -1; }
+  .sidebar { grid-row: 2; position: sticky; top: 62px; height: calc(100dvh - 62px); z-index: 30; }
+  #btn-menu { display: none; }
+  .sidebar-close { display: none; }
+  .drawer-backdrop { display: none !important; }
+  .camera-stage { max-height: 62dvh; max-width: 540px; }
+}
+
+@media (min-width: 1180px) {
+  .stats-grid { grid-template-columns: repeat(4, 1fr); }
+  .grid-gallery { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+}
+
+@media (max-width: 899px) {
+  .sidebar { box-shadow: var(--shadow-lg); }
+}
+
+@media (max-width: 600px) {
+  .app-main { padding: 14px 12px 92px; }
+  .view-title { font-size: 21px; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .grid-2 { grid-template-columns: 1fr; }
+  .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid-subjects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .status-pill span { display: none; }
+  .status-pill { padding: 7px; }
+  .brand-text span { display: none; }
+  .header-actions { gap: 2px; }
+  .card { padding: 14px; border-radius: 18px; }
+  .btn { padding-inline: 13px; }
+  .camera-stage { aspect-ratio: 9/13; max-height: 62dvh; }
+}
+
+@media (max-width: 360px) {
+  .btn-lang { display: none; }
+  .grid-subjects, .grid-gallery { grid-template-columns: 1fr 1fr; gap: 7px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
